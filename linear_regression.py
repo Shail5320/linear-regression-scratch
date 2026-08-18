@@ -1,7 +1,6 @@
 import numpy as np
 import time
 
-# --- THE DATA ---
 # X = Square footage of house (scaled), y = House Price (in hundreds of thousands)
 X = np.array([1.0, 2.0, 3.0, 4.0, 5.0])
 y = np.array([2.0, 3.9, 6.1, 8.0, 10.2]) # Notice it roughly follows: price = 2 * size
@@ -33,7 +32,6 @@ def train_linear_regression(X, y, epochs=5, lr=0.05):
         beta_0 -= lr * db0
         beta_1 -= lr * db1
         
-        # --- Print Dashboard ---
         print(f"🎬 EPOCH {epoch}")
         print(f"   Current Equation : y = {beta_1:.4f}x + {beta_0:.4f}")
         print(f"   Total MSE Loss   : {loss:.6f}")
